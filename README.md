@@ -1,25 +1,27 @@
-# My ePortfolio
+# Benjamin Anderson — personal portfolio
 
-This is my personal portfolio of projects!
+A responsive, buildless redesign of the supplied ePortfolio. Open `index.html` directly in a browser, or serve this directory with:
 
-https://benjaminanderson.xyz/
-## Table of Contents
+```powershell
+python -m http.server 4173 --bind 127.0.0.1
+```
 
-- [Demo](#demo)
-- [Technologies Used](#technologies-used)
-- [License](#license)
+Visit `http://127.0.0.1:4173`. No packages or build step are required. Stop the server with Ctrl+C.
 
-## Demo
-![p1](https://github.com/user-attachments/assets/b8a02bca-d971-449c-a083-71834cf527bc)
-![p2](https://github.com/user-attachments/assets/66f93cf2-b133-4c12-8c9f-7e83caab9985)
-![p3](https://github.com/user-attachments/assets/57d00421-2469-4027-9495-fcbc91125c98)
-![p4](https://github.com/user-attachments/assets/40df6309-7153-426f-bb7f-c20c2f7de245)
+## Editing
 
-## Technologies Used
+- `index.html`: biography, projects, credentials, contact details, and social metadata.
+- `styles.css`: layout, color palette, responsive styling, reduced motion, and print styling.
+- `script.js`: mobile navigation and footer year. Content, links, the email draft button, and case-study disclosure work without JavaScript.
+- `assets/Benjamin Anderson.pdf`: resume, preserved from the supplied archive.
 
-- ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white&color=E34F26)
-- ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white&color=1572B6)
-- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&color=F7DF1E)
+## Content and deployment
+
+All project descriptions and credentials are based on the supplied archive. Case studies identify lab or simulated work where supported; no performance figures, employment details, or certification verification URLs have been invented. Credential status and the supplied resume have not been independently verified or updated.
+
+The original Google Analytics measurement ID (`G-EMTH1EFBZZ`) is preserved. Social-preview metadata uses the original README's domain, `https://benjaminanderson.xyz/`; change the absolute Open Graph URLs if deploying elsewhere. The supplied image files are local, with no font or icon CDN dependencies.
+
+Upload the contents of this directory to your existing static website host to replace the current site. This copy has not been published or connected to hosting.
 
 ## License
 
@@ -27,20 +29,8 @@ MIT License
 
 Copyright (c) 2024 Benjamin Anderson
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
